@@ -1,0 +1,153 @@
+{
+  "clauses": [
+    {
+      "excerpt": "a prime p",
+      "id": "twin",
+      "lean_fragment": "Nat.Prime p",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "p-2 or p+2 prime",
+      "id": "two",
+      "lean_fragment": "Nat.Prime (p - 2) ∨ Nat.Prime (p + 2)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a prime q",
+      "id": "cousin",
+      "lean_fragment": "Nat.Prime q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "q-4 or q+4 prime",
+      "id": "four",
+      "lean_fragment": "Nat.Prime (q - 4) ∨ Nat.Prime (q + 4)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2n as p + q",
+      "id": "total",
+      "lean_fragment": "p + q = 2 * n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "n > 2",
+      "id": "lower",
+      "lean_fragment": "2 < n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) > 0",
+      "id": "positive",
+      "lean_fragment": "∃ p q : Nat, ashterPair n p q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "0,0,1,1,2,1,3",
+      "id": "prefix",
+      "lean_fragment": "[0,0,1,1,2,1,3",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "%O A401368 1,5",
+      "id": "offset",
+      "lean_fragment": "ashterCount (i + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "8,7,6,10,4,4,8,5,5,8",
+      "id": "length",
+      "lean_fragment": "i < 93",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Number of ways",
+      "id": "count",
+      "lean_fragment": "List.range (2 * n + 1)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(15) = 5",
+      "id": "example",
+      "lean_fragment": "ashterPair 15 p q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "7 + 23 = 11 + 19 = 13 + 17 = 17 + 13 = 19 + 11",
+      "id": "pairs",
+      "lean_fragment": "[(7,23),(11,19),(13,17),(17,13),(19,11)]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2n <= 3.4*10^10",
+      "id": "bound",
+      "lean_fragment": "2 * n ≤ 34000000000",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-71c7ef3839e511d783fffc6cb129b4dbf1ac19c2",
+  "reading": {
+    "en": {
+      "contribution": "The exact counts and the example distinguish the ordered count from merely finding a representation.",
+      "credit": "Ali Ashter gave the counts, example and verification through thirty four billion in A401368. Paul Bilokon previously reported coverage through one hundred million in Theorem 2.1 of his paper on Polignac families.",
+      "motivation": "Some pairs work in both orders. What exactly is counted, and how far does the reported finite check go?",
+      "statement": "For an integer $n\\ge 1$, let $a(n)$ count ordered pairs of primes $(p,q)$ with $p+q=2n$ for which at least one of $p-2,p+2$ is prime and at least one of $q-4,q+4$ is prime. Thus $p$ belongs to a twin prime pair and $q$ to a cousin prime pair. We allow $p=q$.\n\nFor indices $1$ to $93$, the counts in order are given below. Continue from one row to the next.\n\n$(0,0,1,1,2,1,3,3,3,4,4,5,4,3,5,3)$\n\n$(3,4,2,3,4,4,4,6,5,4,7,3,3,5,3,3)$\n\n$(4,2,3,5,5,4,7,4,5,8,5,4,6,2,2,5)$\n\n$(3,4,5,4,4,8,8,8,12,7,6,11,5,5,9,4)$\n\n$(5,6,3,2,8,7,7,11,5,5,9,5,5,8,4,4)$\n\n$(6,2,3,8,7,6,10,4,4,8,5,5,8)$\n\nFor $n=15$, exactly five pairs contribute, giving $$30=7+23=11+19=13+17=17+13=19+11.$$\n\nEvery even integer $2n$ with $6\\le 2n\\le 34\\,000\\,000\\,000$ has at least one such representation.",
+      "title": "Counts and finite range for sums of a twin prime and a cousin prime"
+    },
+    "zh": {
+      "contribution": "逐项计数和具体例子能检验交换加数后应如何计数。",
+      "credit": "Ali Ashter 在 A401368 中给出了这些计数、例子和截至三百四十亿的验证记录。Paul Bilokon 此前在讨论波利尼亚克素数族的论文定理 2.1 中报告了截至一亿的结果。",
+      "motivation": "有的素数对交换顺序后仍然符合条件。原数列如何计数，文中报告的验证覆盖到哪里？",
+      "statement": "对整数 $n\\ge 1$，用 $a(n)$ 表示满足下列条件的有序素数对 $(p,q)$ 的个数。要求 $p+q=2n$，且 $p-2,p+2$ 中至少有一个素数，$q-4,q+4$ 中也至少有一个素数。换句话说，$p$ 属于一对孪生素数，$q$ 属于一对相差四的素数。允许 $p=q$。\n\n按从上到下的顺序接续各行，$a(1)$ 到 $a(93)$ 依次为\n\n$(0,0,1,1,2,1,3,3,3,4,4,5,4,3,5,3)$\n\n$(3,4,2,3,4,4,4,6,5,4,7,3,3,5,3,3)$\n\n$(4,2,3,5,5,4,7,4,5,8,5,4,6,2,2,5)$\n\n$(3,4,5,4,4,8,8,8,12,7,6,11,5,5,9,4)$\n\n$(5,6,3,2,8,7,7,11,5,5,9,5,5,8,4,4)$\n\n$(6,2,3,8,7,6,10,4,4,8,5,5,8)$\n\n当 $n=15$ 时，恰有五个有序对符合条件，给出 $$30=7+23=11+19=13+17=17+13=19+11.$$\n\n每个满足 $6\\le 2n\\le 34\\,000\\,000\\,000$ 的偶数 $2n$ 至少有一种这样的表示。",
+      "title": "孪生素数与表亲素数之和的计数和有限验证范围"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-080841-3BAD-AshterTwinCousinCountsAndRange",
+  "review_scope": {
+    "boundary_cases": "List positions start at zero and correspond to source indices one through ninety three. The finite coverage bound applies to twice the index. The upper endpoint is included.",
+    "correspondence": {
+      "conclusion": "All ninety three counts, the full set of representations of thirty and positivity throughout the stated interval.",
+      "correspondence": "The predicate checks both summands for primality and each difference in both directions. Natural subtraction gives zero for a negative candidate, which is never prime. The first coordinate determines the second, so the count uses distinct values of the first coordinate without dividing by two. List positions start at zero and correspond to source indices one through ninety three. The finite coverage bound applies to twice the index. The upper endpoint is included.",
+      "definitions": "Use positive primes and allow either neighbor in each test. The two summands may coincide and their prime pairs may overlap. Each ordered pair counts once regardless of how many neighbors qualify.",
+      "hypotheses": "The list uses positive indices. The even targets in the last assertion range from six to thirty four billion inclusive.",
+      "reviewer": "site-review-HMpubc2JAXAu5G9MsP5TK8L7PW3HEzybvqZ35a1XL_8",
+      "scope": "List positions start at zero and correspond to source indices one through ninety three. The finite coverage bound applies to twice the index. The upper endpoint is included.",
+      "source_statement": "For an integer $n\\ge 1$, let $a(n)$ count ordered pairs of primes $(p,q)$ with $p+q=2n$ for which at least one of $p-2,p+2$ is prime and at least one of $q-4,q+4$ is prime. Thus $p$ belongs to a twin prime pair and $q$ to a cousin prime pair. We allow $p=q$.\n\nFor indices $1$ to $93$, the counts in order are given below. Continue from one row to the next.\n\n$(0,0,1,1,2,1,3,3,3,4,4,5,4,3,5,3)$\n\n$(3,4,2,3,4,4,4,6,5,4,7,3,3,5,3,3)$\n\n$(4,2,3,5,5,4,7,4,5,8,5,4,6,2,2,5)$\n\n$(3,4,5,4,4,8,8,8,12,7,6,11,5,5,9,4)$\n\n$(5,6,3,2,8,7,7,11,5,5,9,5,5,8,4,4)$\n\n$(6,2,3,8,7,6,10,4,4,8,5,5,8)$\n\nFor $n=15$, exactly five pairs contribute, giving $$30=7+23=11+19=13+17=17+13=19+11.$$\n\nEvery even integer $2n$ with $6\\le 2n\\le 34\\,000\\,000\\,000$ has at least one such representation."
+    },
+    "dependencies": "Natural numbers, primality, addition, subtraction, finite lists and their lengths.",
+    "domains": "Use positive primes and allow either neighbor in each test. The two summands may coincide and their prime pairs may overlap. Each ordered pair counts once regardless of how many neighbors qualify.",
+    "nonvacuity": "The first two counts vanish. At fifteen, swapping thirteen and seventeen gives a second ordered pair.",
+    "preparer": "site-publication-71c7ef3839e511d783fffc6cb129b4dbf1ac19c2",
+    "reviewer": "site-review-HMpubc2JAXAu5G9MsP5TK8L7PW3HEzybvqZ35a1XL_8",
+    "source_sha256": "18b81198cda216c3be0e3e1393a726878dba511d09085831507cf054a98f0cf8",
+    "target_digest": "ea5ad2549ffe9a7f734a69964baa57294c261471bd0698c46deeef3d234ed6e3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ali Ashter"
+    ],
+    "locator": "OEIS A401368, revision six, lines two to eight and nineteen, initial values, definitions, verified interval, example and offset",
+    "path": "README.md",
+    "prior_credit": "Ali Ashter gave the counts, example and verification through thirty four billion in A401368. Paul Bilokon previously reported coverage through one hundred million in Theorem 2.1 of his paper on Polignac families.",
+    "revision": "71c7ef3839e511d783fffc6cb129b4dbf1ac19c2",
+    "sha256": "18b81198cda216c3be0e3e1393a726878dba511d09085831507cf054a98f0cf8"
+  },
+  "source_digest": "18b81198cda216c3be0e3e1393a726878dba511d09085831507cf054a98f0cf8",
+  "sources": {
+    "README.md": {
+      "sha256": "18b81198cda216c3be0e3e1393a726878dba511d09085831507cf054a98f0cf8"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef ashterPair (n p q : Nat) : Prop :=\n  Nat.Prime p ∧ (Nat.Prime (p - 2) ∨ Nat.Prime (p + 2)) ∧\n  Nat.Prime q ∧ (Nat.Prime (q - 4) ∨ Nat.Prime (q + 4)) ∧\n  p + q = 2 * n\n\ndef ashterCount (n : Nat) : Nat :=\n  ((List.range (2 * n + 1)).filter (fun p =>\n    decide (Nat.Prime p ∧ (Nat.Prime (p - 2) ∨ Nat.Prime (p + 2)) ∧\n      Nat.Prime (2 * n - p) ∧\n      (Nat.Prime (2 * n - p - 4) ∨ Nat.Prime (2 * n - p + 4))))).length\n\ndef ashterTable : List Nat :=\n  [0,0,1,1,2,1,3,3,3,4,4,5,4,3,5,3,3,4,2,3,4,4,4,6,5,4,7,3,3,5,3,3,4,2,3,5,5,4,7,4,5,8,5,4,6,2,2,5,3,4,5,4,4,8,8,8,12,7,6,11,5,5,9,4,5,6,3,2,8,7,7,11,5,5,9,5,5,8,4,4,6,2,3,8,7,6,10,4,4,8,5,5,8]\n\ndef wishpool_target_prop : Prop :=\n  (∀ i : Nat, i < 93 → ashterTable[i]? = some (ashterCount (i + 1))) ∧\n  (∀ p q : Nat, ashterPair 15 p q ↔\n    (p,q) ∈ [(7,23),(11,19),(13,17),(17,13),(19,11)]) ∧\n  (∀ n : Nat, 2 < n → 2 * n ≤ 34000000000 → ∃ p q : Nat, ashterPair n p q)\n",
+    "state": "preparing",
+    "target_digest": "ea5ad2549ffe9a7f734a69964baa57294c261471bd0698c46deeef3d234ed6e3"
+  },
+  "target_id": "proposition"
+}
