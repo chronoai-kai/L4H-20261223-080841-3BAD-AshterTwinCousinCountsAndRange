@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-080841-3BAD-AshterTwinCousinCountsAndRange",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ea5ad2549ffe9a7f734a69964baa57294c261471bd0698c46deeef3d234ed6e3",
+      "source": {
+        "revision": "71c7ef3839e511d783fffc6cb129b4dbf1ac19c2",
+        "path": "README.md",
+        "sha256": "18b81198cda216c3be0e3e1393a726878dba511d09085831507cf054a98f0cf8",
+        "authors": [
+          "Ali Ashter"
+        ],
+        "locator": "OEIS A401368, revision six, lines two to eight and nineteen, initial values, definitions, verified interval, example and offset",
+        "prior_credit": "Ali Ashter gave the counts, example and verification through thirty four billion in A401368. Paul Bilokon previously reported coverage through one hundred million in Theorem 2.1 of his paper on Polignac families."
+      },
+      "reading": {
+        "en": {
+          "statement": "For an integer $n\\ge 1$, let $a(n)$ count ordered pairs of primes $(p,q)$ with $p+q=2n$ for which at least one of $p-2,p+2$ is prime and at least one of $q-4,q+4$ is prime. Thus $p$ belongs to a twin prime pair and $q$ to a cousin prime pair. We allow $p=q$.\n\nFor indices $1$ to $93$, the counts in order are given below. Continue from one row to the next.\n\n$(0,0,1,1,2,1,3,3,3,4,4,5,4,3,5,3)$\n\n$(3,4,2,3,4,4,4,6,5,4,7,3,3,5,3,3)$\n\n$(4,2,3,5,5,4,7,4,5,8,5,4,6,2,2,5)$\n\n$(3,4,5,4,4,8,8,8,12,7,6,11,5,5,9,4)$\n\n$(5,6,3,2,8,7,7,11,5,5,9,5,5,8,4,4)$\n\n$(6,2,3,8,7,6,10,4,4,8,5,5,8)$\n\nFor $n=15$, exactly five pairs contribute, giving $$30=7+23=11+19=13+17=17+13=19+11.$$\n\nEvery even integer $2n$ with $6\\le 2n\\le 34\\,000\\,000\\,000$ has at least one such representation.",
+          "title": "Counts and finite range for sums of a twin prime and a cousin prime",
+          "value": "The exact counts and the example distinguish the ordered count from merely finding a representation."
+        },
+        "zh": {
+          "statement": "对整数 $n\\ge 1$，用 $a(n)$ 表示满足下列条件的有序素数对 $(p,q)$ 的个数。要求 $p+q=2n$，且 $p-2,p+2$ 中至少有一个素数，$q-4,q+4$ 中也至少有一个素数。换句话说，$p$ 属于一对孪生素数，$q$ 属于一对相差四的素数。允许 $p=q$。\n\n按从上到下的顺序接续各行，$a(1)$ 到 $a(93)$ 依次为\n\n$(0,0,1,1,2,1,3,3,3,4,4,5,4,3,5,3)$\n\n$(3,4,2,3,4,4,4,6,5,4,7,3,3,5,3,3)$\n\n$(4,2,3,5,5,4,7,4,5,8,5,4,6,2,2,5)$\n\n$(3,4,5,4,4,8,8,8,12,7,6,11,5,5,9,4)$\n\n$(5,6,3,2,8,7,7,11,5,5,9,5,5,8,4,4)$\n\n$(6,2,3,8,7,6,10,4,4,8,5,5,8)$\n\n当 $n=15$ 时，恰有五个有序对符合条件，给出 $$30=7+23=11+19=13+17=17+13=19+11.$$\n\n每个满足 $6\\le 2n\\le 34\\,000\\,000\\,000$ 的偶数 $2n$ 至少有一种这样的表示。",
+          "title": "孪生素数与表亲素数之和的计数和有限验证范围",
+          "value": "逐项计数和具体例子能检验交换加数后应如何计数。"
+        }
+      }
+    }
+  }
 }
